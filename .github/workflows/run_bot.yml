@@ -17,4 +17,7 @@ jobs:
           node-version: '20'
 
       - name: Run Script
-        run: node myscan.js
+        # 使用 node 直接執行根目錄下的 myscan.js
+        run: |
+          ls -R # 這行會幫你列出檔案，如果出錯我們能從日誌看到檔案在哪
+          node myscan.js
